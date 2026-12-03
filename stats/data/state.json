@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-02T04:18:59Z"
+   "last_ok": "2026-12-03T04:51:25Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,16 +88,16 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-02T04:18:59Z"
+   "last_ok": "2026-12-03T04:51:25Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-02T04:18:59Z",
+ "last_run": "2026-12-03T04:51:25Z",
  "reposted": "v2-launch",
- "scan_day": "2026-12-02",
+ "scan_day": "2026-12-03",
  "sent": {
   "checkin:tt:2026-11-15-cannon-to-the-kraken-cutscene:168": "2026-11-24T13:32:51Z",
   "checkin:tt:2026-11-15-cannon-to-the-kraken-cutscene:24": "2026-11-18T12:00:25Z",
@@ -148,139 +148,139 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-02T04:18:59Z",
+  "fetched": "2026-12-03T04:51:25Z",
   "rows": [
    {
-    "age_days": 5.0,
-    "growth": 18.97,
-    "id": "10779054720",
-    "name": "ARABSPIN [COMINGBACK!] [UPDATE]",
-    "players": 4726.0,
-    "reasons": "players ×19.0 vs last week; buzzing across platforms",
+    "age_days": 2.0,
+    "growth": null,
+    "id": "10780099901",
+    "name": "[W3💧] Fish For Sea Animals",
+    "players": 7157.0,
+    "reasons": "buzzing across platforms",
     "score": 62.0,
+    "sea": true,
+    "url": "https://www.roblox.com/games/start?universeId=10780099901"
+   },
+   {
+    "age_days": 1.0,
+    "growth": null,
+    "id": "10780152029",
+    "name": "[Pokemon Brick Bronze] [Roria Conquest]",
+    "players": 716.0,
+    "reasons": "buzzing across platforms",
+    "score": 58.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779054720"
+    "url": "https://www.roblox.com/games/start?universeId=10780152029"
+   },
+   {
+    "age_days": 2.0,
+    "growth": null,
+    "id": "10779969749",
+    "name": "Realistic Ragdoll Soccer",
+    "players": 929.0,
+    "reasons": "buzzing across platforms",
+    "score": 54.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10779969749"
    },
    {
     "age_days": 4.0,
     "growth": null,
-    "id": "10779198597",
-    "name": "Fling the Weekly",
-    "players": 2606.0,
+    "id": "10779494095",
+    "name": "ARABSPIN [COMING BACK]",
+    "players": 5218.0,
     "reasons": "buzzing across platforms",
-    "score": 48.0,
+    "score": 53.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779198597"
+    "url": "https://www.roblox.com/games/start?universeId=10779494095"
    },
    {
-    "age_days": 11.0,
-    "growth": 42.65,
-    "id": "10777876402",
-    "name": "[🏆UPD] Superhero Ragdoll ",
-    "players": 10422.0,
-    "reasons": "players ×42.7 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 46.0,
+    "age_days": 8.0,
+    "growth": null,
+    "id": "10778855232",
+    "name": "(❄️) Hatch The LEGENDARY EGG!",
+    "players": 4250.0,
+    "reasons": "buzzing across platforms",
+    "score": 40.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10777876402"
-   },
-   {
-    "age_days": 10.0,
-    "growth": 46.41,
-    "id": "10778033190",
-    "name": "Anime Champions X [NEW]",
-    "players": 15879.0,
-    "reasons": "players ×46.4 vs last week; buzzing across platforms",
-    "score": 45.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10778033190"
-   },
-   {
-    "age_days": 9.0,
-    "growth": 7.24,
-    "id": "10778274769",
-    "name": "Free Fire Zone (MAX)",
-    "players": 1892.0,
-    "reasons": "players ×7.2 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 43.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10778274769"
+    "url": "https://www.roblox.com/games/start?universeId=10778855232"
    },
    {
     "age_days": 13.0,
-    "growth": 214.07,
-    "id": "10777355901",
-    "name": "One Block Horrors But Gun",
-    "players": 62831.0,
-    "reasons": "players ×214.1 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 41.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10777355901"
-   },
-   {
-    "age_days": 6.0,
-    "growth": 34.91,
-    "id": "10778869268",
-    "name": "The Great Build",
-    "players": 5649.0,
-    "reasons": "players ×34.9 vs last week; 25 min played per player; 1 new Shorts about it",
-    "score": 41.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10778869268"
-   },
-   {
-    "age_days": 14.0,
-    "growth": 11.86,
-    "id": "10777186015",
-    "name": "Java PVP",
-    "players": 6395.0,
-    "reasons": "players ×11.9 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 40.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10777186015"
-   },
-   {
-    "age_days": 4.0,
-    "growth": 8.26,
-    "id": "10779151688",
-    "name": "Pokemon Brick Bronze Rebirth",
-    "players": 344.0,
-    "reasons": "players ×8.3 vs last week; buzzing across platforms",
-    "score": 39.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779151688"
-   },
-   {
-    "age_days": 12.0,
-    "growth": 16.51,
-    "id": "10777522923",
-    "name": "Throw Key to Escape Prison",
-    "players": 3607.0,
-    "reasons": "players ×16.5 vs last week; buzzing across platforms",
-    "score": 38.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10777522923"
-   },
-   {
-    "age_days": 11.0,
-    "growth": 7.96,
+    "growth": null,
     "id": "10777820644",
     "name": "[🌾] Golden Field",
-    "players": 4502.0,
-    "reasons": "players ×8.0 vs last week; buzzing across platforms",
-    "score": 38.0,
+    "players": 4368.0,
+    "reasons": "buzzing across platforms",
+    "score": 36.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10777820644"
    },
    {
-    "age_days": 16.0,
-    "growth": 31.1,
+    "age_days": 8.0,
+    "growth": null,
+    "id": "10778913594",
+    "name": "[🎨] Draw My Avatar",
+    "players": 1503.0,
+    "reasons": "buzzing across platforms",
+    "score": 34.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10778913594"
+   },
+   {
+    "age_days": 14.0,
+    "growth": null,
+    "id": "10777522599",
+    "name": "Ragdoll MMA Club 🥊",
+    "players": 5178.0,
+    "reasons": "forecast: big rise ahead; buzzing across platforms",
+    "score": 32.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10777522599"
+   },
+   {
+    "age_days": 18.0,
+    "growth": null,
     "id": "10776692342",
     "name": "Snipe For Animals",
-    "players": 14478.0,
-    "reasons": "players ×31.1 vs last week; buzzing across platforms",
-    "score": 37.0,
+    "players": 74745.0,
+    "reasons": "forecast: big rise ahead; buzzing across platforms",
+    "score": 31.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10776692342"
+   },
+   {
+    "age_days": 10.0,
+    "growth": null,
+    "id": "10778452008",
+    "name": "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
+    "players": 9228.0,
+    "reasons": "forecast: more growth ahead; buzzing across platforms",
+    "score": 31.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10778452008"
+   },
+   {
+    "age_days": 19.0,
+    "growth": null,
+    "id": "10776408857",
+    "name": "Steal with Spider Arms🕷️",
+    "players": 42898.0,
+    "reasons": "forecast: big rise ahead; buzzing across platforms",
+    "score": 30.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10776408857"
+   },
+   {
+    "age_days": 13.0,
+    "growth": null,
+    "id": "10777876402",
+    "name": "[🏆UPD] Superhero Ragdoll ",
+    "players": 6365.0,
+    "reasons": "buzzing across platforms",
+    "score": 29.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10777876402"
    }
   ],
   "site": "https://f-testr.github.io/TrendBot/"
