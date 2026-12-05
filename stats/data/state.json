@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-05T04:14:30Z"
+   "last_ok": "2026-12-05T14:13:34Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,14 +88,14 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-05T04:14:30Z"
+   "last_ok": "2026-12-05T14:13:34Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-05T04:14:30Z",
+ "last_run": "2026-12-05T14:13:34Z",
  "reposted": "v2-launch",
  "scan_day": "2026-12-05",
  "sent": {
@@ -148,139 +148,139 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-05T04:14:30Z",
+  "fetched": "2026-12-05T14:13:34Z",
   "rows": [
-   {
-    "age_days": 4.0,
-    "growth": 13.49,
-    "id": "10780099901",
-    "name": "[W3💧] Fish For Sea Animals",
-    "players": 2902.0,
-    "reasons": "players ×13.5 vs last week; charting abroad first (4 countries); buzzing across platforms",
-    "score": 76.0,
-    "sea": true,
-    "url": "https://www.roblox.com/games/start?universeId=10780099901"
-   },
-   {
-    "age_days": 6.0,
-    "growth": 17.81,
-    "id": "10779494095",
-    "name": "ARABSPIN [COMING BACK]",
-    "players": 6507.0,
-    "reasons": "players ×17.8 vs last week; charting abroad first (3 countries); buzzing across platforms",
-    "score": 74.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779494095"
-   },
    {
     "age_days": 2.0,
     "growth": null,
-    "id": "10780484821",
-    "name": "Pokemon Brick Bronze Rebirth",
-    "players": 2403.0,
+    "id": "10780708770",
+    "name": "Saimai Town",
+    "players": 4113.0,
     "reasons": "buzzing across platforms",
     "score": 74.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10780708770"
+   },
+   {
+    "age_days": 3.0,
+    "growth": 2.97,
+    "id": "10780484821",
+    "name": "Pokemon Brick Bronze Rebirth",
+    "players": 3036.0,
+    "reasons": "players ×3.0 vs last week; buzzing across platforms",
+    "score": 73.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10780484821"
    },
    {
-    "age_days": 10.0,
-    "growth": 5.9,
+    "age_days": 12.0,
+    "growth": 10.54,
+    "id": "10778750266",
+    "name": "Jupiter Incident: 2011",
+    "players": 22527.0,
+    "reasons": "players ×10.5 vs last week; forecast: big rise ahead; 33 min played per player",
+    "score": 65.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10778750266"
+   },
+   {
+    "age_days": 29.0,
+    "growth": 39.79,
+    "id": "10774954920",
+    "name": "Horror Stories [The Hob]",
+    "players": 55134.0,
+    "reasons": "players ×39.8 vs last week; forecast: big rise ahead; 30 min played per player",
+    "score": 64.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10774954920"
+   },
+   {
+    "age_days": 5.0,
+    "growth": 2.84,
+    "id": "10780099901",
+    "name": "[W3💧] Fish For Sea Animals",
+    "players": 3094.0,
+    "reasons": "players ×2.8 vs last week; charting abroad first (3 countries); buzzing across platforms",
+    "score": 63.0,
+    "sea": true,
+    "url": "https://www.roblox.com/games/start?universeId=10780099901"
+   },
+   {
+    "age_days": 11.0,
+    "growth": 7.92,
     "id": "10778913594",
     "name": "[🎨] Draw My Avatar",
-    "players": 4018.0,
-    "reasons": "players ×5.9 vs last week; forecast: big rise ahead; charting abroad first (2 countries)",
+    "players": 12706.0,
+    "reasons": "players ×7.9 vs last week; forecast: big rise ahead; buzzing across platforms",
     "score": 56.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10778913594"
    },
    {
-    "age_days": 18.0,
-    "growth": 8.8,
-    "id": "10777060991",
-    "name": "TROLL Hug Glass Bridge",
-    "players": 4717.0,
-    "reasons": "players ×8.8 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 53.0,
+    "age_days": 14.0,
+    "growth": 8.75,
+    "id": "10778228406",
+    "name": "Ragdoll Trampoline Park [Early Access]",
+    "players": 9194.0,
+    "reasons": "12 min played per player; players ×8.8 vs last week; buzzing across platforms",
+    "score": 52.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10777060991"
+    "url": "https://www.roblox.com/games/start?universeId=10778228406"
    },
    {
-    "age_days": 16.0,
-    "growth": 16.42,
+    "age_days": 6.0,
+    "growth": 2.74,
+    "id": "10779812853",
+    "name": "One Block Horror [GUNS]",
+    "players": 4418.0,
+    "reasons": "players ×2.7 vs last week; buzzing across platforms",
+    "score": 52.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10779812853"
+   },
+   {
+    "age_days": 17.0,
+    "growth": 15.53,
     "id": "10777600356",
     "name": "Rideout Gang [TESTING]",
-    "players": 8236.0,
-    "reasons": "players ×16.4 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 52.0,
+    "players": 17320.0,
+    "reasons": "players ×15.5 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 50.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10777600356"
    },
    {
-    "age_days": 28.0,
-    "growth": 32.36,
-    "id": "10774954920",
-    "name": "Horror Stories [The Hob]",
-    "players": 18056.0,
-    "reasons": "players ×32.4 vs last week; 21 min played per player; buzzing across platforms",
-    "score": 50.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10774954920"
-   },
-   {
-    "age_days": 17.0,
-    "growth": 16.65,
-    "id": "10777339959",
-    "name": "🌳 Build Outdoor Houses!",
-    "players": 10734.0,
-    "reasons": "players ×16.7 vs last week; buzzing across platforms",
+    "age_days": 19.0,
+    "growth": 10.25,
+    "id": "10777060991",
+    "name": "TROLL Hug Glass Bridge",
+    "players": 9047.0,
+    "reasons": "players ×10.2 vs last week; forecast: more growth ahead; buzzing across platforms",
     "score": 48.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10777339959"
+    "url": "https://www.roblox.com/games/start?universeId=10777060991"
    },
    {
-    "age_days": 18.0,
-    "growth": 14.1,
-    "id": "10777186015",
-    "name": "Block PVP",
-    "players": 10143.0,
-    "reasons": "players ×14.1 vs last week; forecast: more growth ahead; buzzing across platforms",
-    "score": 46.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10777186015"
-   },
-   {
-    "age_days": 21.0,
-    "growth": 20.59,
-    "id": "10776404377",
-    "name": " [🔨] Block Building Sandbox [PLOTS]",
-    "players": 15181.0,
-    "reasons": "players ×20.6 vs last week; buzzing across platforms",
-    "score": 46.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10776404377"
-   },
-   {
-    "age_days": 10.0,
-    "growth": 5.29,
+    "age_days": 11.0,
+    "growth": 10.9,
     "id": "10778887318",
     "name": "Realistic Bike Crashes",
-    "players": 5478.0,
-    "reasons": "players ×5.3 vs last week; buzzing across platforms",
-    "score": 46.0,
+    "players": 17380.0,
+    "reasons": "players ×10.9 vs last week; buzzing across platforms",
+    "score": 48.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10778887318"
    },
    {
-    "age_days": 17.0,
-    "growth": 18.39,
-    "id": "10777355901",
-    "name": "One Block Horrors But Gun",
-    "players": 43156.0,
-    "reasons": "players ×18.4 vs last week; buzzing across platforms",
-    "score": 45.0,
+    "age_days": 28.0,
+    "growth": 25.55,
+    "id": "10775233577",
+    "name": "Grow Wings!",
+    "players": 31545.0,
+    "reasons": "players ×25.6 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 47.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10777355901"
+    "url": "https://www.roblox.com/games/start?universeId=10775233577"
    }
   ],
   "site": "https://f-testr.github.io/TrendBot/"
