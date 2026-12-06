@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-06T13:16:49Z"
+   "last_ok": "2026-12-06T21:47:47Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,14 +88,14 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-06T13:16:49Z"
+   "last_ok": "2026-12-06T21:47:47Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-06T13:16:49Z",
+ "last_run": "2026-12-06T21:47:47Z",
  "reposted": "v2-launch",
  "scan_day": "2026-12-06",
  "sent": {
@@ -148,7 +148,7 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-06T13:16:49Z",
+  "fetched": "2026-12-06T21:47:47Z",
   "rows": [
    {
     "age_days": 3.0,
