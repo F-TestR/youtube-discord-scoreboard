@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-08T04:17:20Z"
+   "last_ok": "2026-12-08T16:34:29Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,14 +88,14 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-08T04:17:20Z"
+   "last_ok": "2026-12-08T16:34:29Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-08T04:17:20Z",
+ "last_run": "2026-12-08T16:34:29Z",
  "reposted": "v2-launch",
  "scan_day": "2026-12-08",
  "sent": {
@@ -148,139 +148,139 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-08T04:17:20Z",
+  "fetched": "2026-12-08T16:34:29Z",
   "rows": [
    {
-    "age_days": 4.0,
-    "growth": 8.5,
+    "age_days": 5.0,
+    "growth": 9.52,
     "id": "10780708770",
     "name": "Saimai Town",
-    "players": 5914.0,
-    "reasons": "players ×8.5 vs last week; buzzing across platforms",
-    "score": 71.0,
+    "players": 5338.0,
+    "reasons": "players ×9.5 vs last week; looks like past breakouts; buzzing across platforms",
+    "score": 80.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10780708770"
    },
    {
-    "age_days": 3.0,
-    "growth": 5.5,
+    "age_days": 4.0,
+    "growth": 3.77,
     "id": "10781071412",
     "name": "One Block Horrors But Gun",
-    "players": 2342.0,
-    "reasons": "players ×5.5 vs last week; buzzing across platforms",
-    "score": 69.0,
+    "players": 2131.0,
+    "reasons": "looks like past breakouts; players ×3.8 vs last week; buzzing across platforms",
+    "score": 77.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10781071412"
    },
    {
-    "age_days": 3.0,
-    "growth": 2.41,
-    "id": "10781065980",
-    "name": "Gun Block Horror",
-    "players": 991.0,
-    "reasons": "players ×2.4 vs last week; buzzing across platforms",
-    "score": 58.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10781065980"
-   },
-   {
-    "age_days": 1.0,
-    "growth": null,
+    "age_days": 2.0,
+    "growth": 1.29,
     "id": "10781696105",
     "name": "cutie game",
-    "players": 804.0,
-    "reasons": "",
-    "score": 54.0,
+    "players": 3131.0,
+    "reasons": "buzzing across platforms",
+    "score": 68.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10781696105"
    },
    {
-    "age_days": 23.0,
-    "growth": 13.39,
-    "id": "10776654694",
-    "name": "Baan Din Dee",
-    "players": 6604.0,
-    "reasons": "players ×13.4 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 47.0,
+    "age_days": 1.0,
+    "growth": null,
+    "id": "10782202445",
+    "name": "Pokemon",
+    "players": 1297.0,
+    "reasons": "buzzing across platforms",
+    "score": 66.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10776654694"
+    "url": "https://www.roblox.com/games/start?universeId=10782202445"
+   },
+   {
+    "age_days": 4.0,
+    "growth": 2.59,
+    "id": "10781065980",
+    "name": "One Block Horror But Gun",
+    "players": 1584.0,
+    "reasons": "looks like past breakouts; players ×2.6 vs last week; buzzing across platforms",
+    "score": 65.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10781065980"
+   },
+   {
+    "age_days": 4.0,
+    "growth": null,
+    "id": "10780974424",
+    "name": "1v1 MODDED GUN GAME ADMINZ",
+    "players": 4871.0,
+    "reasons": "buzzing across platforms",
+    "score": 56.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10780974424"
+   },
+   {
+    "age_days": 25.0,
+    "growth": 11.94,
+    "id": "10776415800",
+    "name": "100% MURDERER",
+    "players": 12628.0,
+    "reasons": "players ×11.9 vs last week; 19 min played per player; forecast: big rise ahead",
+    "score": 54.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10776415800"
+   },
+   {
+    "age_days": 35.0,
+    "growth": null,
+    "id": "10774442933",
+    "name": "Car Race for Eggs!",
+    "players": 2005.0,
+    "reasons": "growth just accelerated; forecast: big rise ahead; buzzing across platforms",
+    "score": 53.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10774442933"
    },
    {
     "age_days": 11.0,
-    "growth": 10.15,
-    "id": "10779091376",
-    "name": "TROLL Christmas Tower",
-    "players": 2608.0,
-    "reasons": "players ×10.1 vs last week; buzzing across platforms",
-    "score": 47.0,
+    "growth": 7.92,
+    "id": "10779397113",
+    "name": "[🔧] Smash The Cars",
+    "players": 2812.0,
+    "reasons": "players ×7.9 vs last week; forecast: big rise ahead; looks like past breakouts",
+    "score": 52.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779091376"
+    "url": "https://www.roblox.com/games/start?universeId=10779397113"
    },
    {
-    "age_days": 14.0,
-    "growth": 6.56,
-    "id": "10778750266",
-    "name": "[CHAPTER 2] Jupiter Incident: 2011",
-    "players": 9683.0,
-    "reasons": "players ×6.6 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 46.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10778750266"
-   },
-   {
-    "age_days": 12.0,
-    "growth": 10.67,
-    "id": "10778951107",
-    "name": "[UPDATE 🎉] running monkeys",
-    "players": 5508.0,
-    "reasons": "players ×10.7 vs last week; buzzing across platforms",
-    "score": 45.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10778951107"
-   },
-   {
-    "age_days": 7.0,
-    "growth": null,
+    "age_days": 8.0,
+    "growth": 21.33,
     "id": "10780095983",
     "name": "Horror One Block [GUNS]",
-    "players": 11961.0,
-    "reasons": "buzzing across platforms",
-    "score": 45.0,
+    "players": 9292.0,
+    "reasons": "players ×21.3 vs last week; buzzing across platforms",
+    "score": 52.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10780095983"
    },
    {
-    "age_days": 21.0,
-    "growth": 15.54,
+    "age_days": 22.0,
+    "growth": 13.73,
     "id": "10777133826",
     "name": "Pickup Simulator [ID]",
-    "players": 8528.0,
-    "reasons": "players ×15.5 vs last week; buzzing across platforms",
-    "score": 44.0,
+    "players": 6340.0,
+    "reasons": "players ×13.7 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 47.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10777133826"
    },
    {
-    "age_days": 13.0,
-    "growth": 27.67,
+    "age_days": 14.0,
+    "growth": 21.99,
     "id": "10778887318",
     "name": "Realistic Bike Crashes",
-    "players": 13657.0,
-    "reasons": "players ×27.7 vs last week; buzzing across platforms",
+    "players": 19888.0,
+    "reasons": "players ×22.0 vs last week; buzzing across platforms",
     "score": 43.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10778887318"
-   },
-   {
-    "age_days": 10.0,
-    "growth": 4.65,
-    "id": "10779397113",
-    "name": "[🔧] Smash The Cars",
-    "players": 4917.0,
-    "reasons": "players ×4.6 vs last week; buzzing across platforms",
-    "score": 42.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779397113"
    }
   ],
   "site": "https://f-testr.github.io/TrendBot/"
