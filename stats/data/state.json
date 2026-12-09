@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-09T02:31:01Z"
+   "last_ok": "2026-12-09T16:25:37Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,14 +88,14 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-09T02:31:01Z"
+   "last_ok": "2026-12-09T16:25:37Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-09T02:31:01Z",
+ "last_run": "2026-12-09T16:25:37Z",
  "reposted": "v2-launch",
  "scan_day": "2026-12-09",
  "sent": {
@@ -148,139 +148,139 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-09T02:31:01Z",
+  "fetched": "2026-12-09T16:25:37Z",
   "rows": [
    {
-    "age_days": 5.0,
-    "growth": 9.52,
-    "id": "10780708770",
-    "name": "Saimai Town",
-    "players": 5338.0,
-    "reasons": "players ×9.5 vs last week; looks like past breakouts; buzzing across platforms",
-    "score": 80.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10780708770"
-   },
-   {
-    "age_days": 4.0,
-    "growth": 3.77,
-    "id": "10781071412",
-    "name": "One Block Horrors But Gun",
-    "players": 2131.0,
-    "reasons": "looks like past breakouts; players ×3.8 vs last week; buzzing across platforms",
-    "score": 77.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10781071412"
-   },
-   {
     "age_days": 2.0,
-    "growth": 1.29,
-    "id": "10781696105",
-    "name": "cutie game",
-    "players": 3131.0,
-    "reasons": "buzzing across platforms",
-    "score": 68.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10781696105"
-   },
-   {
-    "age_days": 1.0,
-    "growth": null,
+    "growth": 4.82,
     "id": "10782202445",
-    "name": "Pokemon",
-    "players": 1297.0,
-    "reasons": "buzzing across platforms",
-    "score": 66.0,
+    "name": "Pokemon Bronze Rebirth",
+    "players": 1583.0,
+    "reasons": "looks like past breakouts; players ×4.8 vs last week; part of a wave (\"rebirth\", 2 new games)",
+    "score": 85.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10782202445"
    },
    {
-    "age_days": 4.0,
-    "growth": 2.59,
+    "age_days": 3.0,
+    "growth": 6.54,
+    "id": "10781696105",
+    "name": "cutie game",
+    "players": 2462.0,
+    "reasons": "looks like past breakouts; players ×6.5 vs last week; buzzing across platforms",
+    "score": 83.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10781696105"
+   },
+   {
+    "age_days": 6.0,
+    "growth": 11.14,
+    "id": "10780708770",
+    "name": "Saimai Town",
+    "players": 3527.0,
+    "reasons": "players ×11.1 vs last week; looks like past breakouts; buzzing across platforms",
+    "score": 81.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10780708770"
+   },
+   {
+    "age_days": 5.0,
+    "growth": 3.63,
     "id": "10781065980",
     "name": "One Block Horror But Gun",
-    "players": 1584.0,
-    "reasons": "looks like past breakouts; players ×2.6 vs last week; buzzing across platforms",
-    "score": 65.0,
+    "players": 1347.0,
+    "reasons": "looks like past breakouts; forecast: big rise ahead; players ×3.6 vs last week",
+    "score": 74.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10781065980"
    },
    {
-    "age_days": 4.0,
-    "growth": null,
-    "id": "10780974424",
-    "name": "1v1 MODDED GUN GAME ADMINZ",
-    "players": 4871.0,
-    "reasons": "buzzing across platforms",
-    "score": 56.0,
+    "age_days": 13.0,
+    "growth": 2.54,
+    "id": "10779226439",
+    "name": "[World 4] Grow Every Bite 2",
+    "players": 738.0,
+    "reasons": "growth just accelerated; forecast: big rise ahead; players ×2.5 vs last week",
+    "score": 73.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10780974424"
+    "url": "https://www.roblox.com/games/start?universeId=10779226439"
    },
    {
-    "age_days": 25.0,
-    "growth": 11.94,
-    "id": "10776415800",
-    "name": "100% MURDERER",
-    "players": 12628.0,
-    "reasons": "players ×11.9 vs last week; 19 min played per player; forecast: big rise ahead",
-    "score": 54.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10776415800"
-   },
-   {
-    "age_days": 35.0,
-    "growth": null,
-    "id": "10774442933",
-    "name": "Car Race for Eggs!",
-    "players": 2005.0,
-    "reasons": "growth just accelerated; forecast: big rise ahead; buzzing across platforms",
-    "score": 53.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10774442933"
-   },
-   {
-    "age_days": 11.0,
-    "growth": 7.92,
-    "id": "10779397113",
-    "name": "[🔧] Smash The Cars",
-    "players": 2812.0,
-    "reasons": "players ×7.9 vs last week; forecast: big rise ahead; looks like past breakouts",
-    "score": 52.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779397113"
-   },
-   {
-    "age_days": 8.0,
-    "growth": 21.33,
+    "age_days": 9.0,
+    "growth": 36.83,
     "id": "10780095983",
     "name": "Horror One Block [GUNS]",
-    "players": 9292.0,
-    "reasons": "players ×21.3 vs last week; buzzing across platforms",
-    "score": 52.0,
+    "players": 8322.0,
+    "reasons": "players ×36.8 vs last week; 34 min played per player; part of a wave (\"block\", 2 new games)",
+    "score": 59.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10780095983"
    },
    {
-    "age_days": 22.0,
-    "growth": 13.73,
-    "id": "10777133826",
-    "name": "Pickup Simulator [ID]",
-    "players": 6340.0,
-    "reasons": "players ×13.7 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 47.0,
+    "age_days": 34.0,
+    "growth": 81.79,
+    "id": "10774764208",
+    "name": "[UPD3] Anime Pixel Legends",
+    "players": 604065.0,
+    "reasons": "players ×81.8 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 58.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10777133826"
+    "url": "https://www.roblox.com/games/start?universeId=10774764208"
    },
    {
-    "age_days": 14.0,
-    "growth": 21.99,
-    "id": "10778887318",
-    "name": "Realistic Bike Crashes",
-    "players": 19888.0,
-    "reasons": "players ×22.0 vs last week; buzzing across platforms",
-    "score": 43.0,
+    "age_days": 9.0,
+    "growth": 4.14,
+    "id": "10779969749",
+    "name": "Realistic Ragdoll Soccer",
+    "players": 2984.0,
+    "reasons": "forecast: big rise ahead; players ×4.1 vs last week; buzzing across platforms",
+    "score": 55.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10778887318"
+    "url": "https://www.roblox.com/games/start?universeId=10779969749"
+   },
+   {
+    "age_days": 11.0,
+    "growth": 9.07,
+    "id": "10779610025",
+    "name": "Hair Sandbox : Real Hair !",
+    "players": 1676.0,
+    "reasons": "players ×9.1 vs last week; looks like past breakouts; forecast: more growth ahead",
+    "score": 53.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10779610025"
+   },
+   {
+    "age_days": 6.0,
+    "growth": 3.18,
+    "id": "10780711325",
+    "name": "Bike Engine [NEW]",
+    "players": 1654.0,
+    "reasons": "players ×3.2 vs last week; buzzing across platforms",
+    "score": 53.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10780711325"
+   },
+   {
+    "age_days": 5.0,
+    "growth": 4.45,
+    "id": "10781071412",
+    "name": "One Block Horrors But Gun",
+    "players": 464.0,
+    "reasons": "looks like past breakouts; players ×4.4 vs last week; forecast: more growth ahead",
+    "score": 51.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10781071412"
+   },
+   {
+    "age_days": 26.0,
+    "growth": 15.44,
+    "id": "10776415800",
+    "name": "100% MURDERER",
+    "players": 8213.0,
+    "reasons": "players ×15.4 vs last week; 19 min played per player; forecast: more growth ahead",
+    "score": 50.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10776415800"
    }
   ],
   "site": "https://f-testr.github.io/TrendBot/"
