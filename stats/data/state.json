@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-09T16:25:37Z"
+   "last_ok": "2026-12-10T06:47:16Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,16 +88,16 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-09T16:25:37Z"
+   "last_ok": "2026-12-10T06:47:16Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-09T16:25:37Z",
+ "last_run": "2026-12-10T06:47:16Z",
  "reposted": "v2-launch",
- "scan_day": "2026-12-09",
+ "scan_day": "2026-12-10",
  "sent": {
   "checkin:tt:2026-11-15-cannon-to-the-kraken-cutscene:168": "2026-11-24T13:32:51Z",
   "checkin:tt:2026-11-15-cannon-to-the-kraken-cutscene:24": "2026-11-18T12:00:25Z",
@@ -148,7 +148,7 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-09T16:25:37Z",
+  "fetched": "2026-12-10T06:47:16Z",
   "rows": [
    {
     "age_days": 2.0,
