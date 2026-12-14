@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-14T04:58:52Z"
+   "last_ok": "2026-12-14T22:21:13Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,14 +88,14 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-14T04:58:52Z"
+   "last_ok": "2026-12-14T22:21:13Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-14T04:58:52Z",
+ "last_run": "2026-12-14T22:21:13Z",
  "reposted": "v2-launch",
  "scan_day": "2026-12-14",
  "sent": {
@@ -148,139 +148,139 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-14T04:58:52Z",
+  "fetched": "2026-12-14T22:21:13Z",
   "rows": [
    {
-    "age_days": 1.0,
-    "growth": null,
-    "id": "10785257470",
-    "name": "RAGDOLL VALLEY {DND}",
-    "players": 3270.0,
-    "reasons": "buzzing across platforms",
-    "score": 70.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10785257470"
-   },
-   {
     "age_days": 2.0,
-    "growth": null,
-    "id": "10784818196",
-    "name": "[Pokemon Brick Bronze] Roria Conquest",
-    "players": 1823.0,
-    "reasons": "buzzing across platforms",
-    "score": 47.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10784818196"
-   },
-   {
-    "age_days": 1.0,
-    "growth": null,
+    "growth": 4.03,
     "id": "10785977848",
     "name": "[Pokemon Brick Bronze] Roria Conquest",
-    "players": 1010.0,
-    "reasons": "",
-    "score": 47.0,
+    "players": 1061.0,
+    "reasons": "looks like past breakouts; players ×4.0 vs last week; part of a wave (\"roria\", 2 new games)",
+    "score": 73.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10785977848"
    },
    {
-    "age_days": 1.0,
-    "growth": null,
-    "id": "10785745809",
-    "name": "[Pokemon Brick Bronze] Bronze Rebirth",
-    "players": 1150.0,
-    "reasons": "",
-    "score": 46.0,
+    "age_days": 2.0,
+    "growth": 9.85,
+    "id": "10785257470",
+    "name": "RAGDOLL VALLEY {DND}",
+    "players": 1533.0,
+    "reasons": "players ×9.9 vs last week; buzzing across platforms",
+    "score": 64.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10785745809"
+    "url": "https://www.roblox.com/games/start?universeId=10785257470"
    },
    {
-    "age_days": 9.0,
-    "growth": 2.43,
+    "age_days": 10.0,
+    "growth": 6.77,
     "id": "10781071412",
     "name": "One Block Horrors But Gun",
-    "players": 8498.0,
-    "reasons": "players ×2.4 vs last week; forecast: more growth ahead; buzzing across platforms",
+    "players": 9816.0,
+    "reasons": "players ×6.8 vs last week; forecast: big rise ahead; buzzing across platforms",
     "score": 40.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10781071412"
    },
    {
-    "age_days": 17.0,
-    "growth": 14.26,
-    "id": "10779094138",
-    "name": "[VEHICLES] Ragdoll Restaurant",
-    "players": 12816.0,
-    "reasons": "players ×14.3 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 39.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779094138"
-   },
-   {
-    "age_days": 15.0,
-    "growth": 13.08,
-    "id": "10779609311",
-    "name": "Advanced Engine Simulator",
-    "players": 12319.0,
-    "reasons": "players ×13.1 vs last week; buzzing across platforms",
-    "score": 39.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779609311"
-   },
-   {
-    "age_days": 9.0,
-    "growth": 3.94,
-    "id": "10781065980",
-    "name": "One Block Horrors [GUNS]",
-    "players": 4029.0,
-    "reasons": "players ×3.9 vs last week; buzzing across platforms",
-    "score": 39.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10781065980"
-   },
-   {
-    "age_days": 22.0,
-    "growth": 10.74,
-    "id": "10778151187",
-    "name": "[UPD] Musket Defender",
-    "players": 9351.0,
-    "reasons": "players ×10.7 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 34.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10778151187"
-   },
-   {
-    "age_days": 10.0,
-    "growth": 2.61,
-    "id": "10780711325",
-    "name": "Bike Engine [NEW]",
-    "players": 3891.0,
-    "reasons": "players ×2.6 vs last week; charting abroad first (4 countries); buzzing across platforms",
-    "score": 33.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10780711325"
-   },
-   {
-    "age_days": 7.0,
+    "age_days": 8.0,
     "growth": null,
     "id": "10781696105",
     "name": "cutie game",
-    "players": 6294.0,
-    "reasons": "looks like past breakouts",
-    "score": 33.0,
+    "players": 3655.0,
+    "reasons": "forecast: big rise ahead; buzzing across platforms",
+    "score": 40.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10781696105"
    },
    {
     "age_days": 11.0,
-    "growth": 7.72,
+    "growth": 21.72,
+    "id": "10780718533",
+    "name": "Make a Story! [Puzzle]",
+    "players": 6781.0,
+    "reasons": "players ×21.7 vs last week; forecast: big rise ahead; 25 min played per player",
+    "score": 36.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10780718533"
+   },
+   {
+    "age_days": 12.0,
+    "growth": 33.23,
     "id": "10780320827",
     "name": " Ragdoll Prison",
-    "players": 10202.0,
-    "reasons": "players ×7.7 vs last week; buzzing across platforms",
-    "score": 32.0,
+    "players": 12160.0,
+    "reasons": "players ×33.2 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 33.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10780320827"
+   },
+   {
+    "age_days": 27.0,
+    "growth": 5.0,
+    "id": "10777368122",
+    "name": "Forsakened",
+    "players": 905.0,
+    "reasons": "growth just accelerated; players ×5.0 vs last week; forecast: more growth ahead",
+    "score": 30.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10777368122"
+   },
+   {
+    "age_days": 15.0,
+    "growth": 17.5,
+    "id": "10779765335",
+    "name": "+1 Build a Queen",
+    "players": 4066.0,
+    "reasons": "players ×17.5 vs last week; buzzing across platforms",
+    "score": 30.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10779765335"
+   },
+   {
+    "age_days": 14.0,
+    "growth": 8.16,
+    "id": "10780101584",
+    "name": "[❄ TREASURE DIG] Excavator Playground",
+    "players": 3340.0,
+    "reasons": "players ×8.2 vs last week; 32 min played per player; buzzing across platforms",
+    "score": 30.0,
+    "sea": true,
+    "url": "https://www.roblox.com/games/start?universeId=10780101584"
+   },
+   {
+    "age_days": 7.0,
+    "growth": 3.15,
+    "id": "10781989116",
+    "name": "[🎁6 AM] Bite by Morning",
+    "players": 653.0,
+    "reasons": "players ×3.2 vs last week; buzzing across platforms",
+    "score": 29.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10781989116"
+   },
+   {
+    "age_days": 10.0,
+    "growth": null,
+    "id": "10781190736",
+    "name": "[ Pokémon Brick Bronze ] [ Bronze Redux ]",
+    "players": 2005.0,
+    "reasons": "forecast: big rise ahead; buzzing across platforms",
+    "score": 29.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10781190736"
+   },
+   {
+    "age_days": 18.0,
+    "growth": 19.94,
+    "id": "10779094138",
+    "name": "[VEHICLES] Ragdoll Restaurant",
+    "players": 8254.0,
+    "reasons": "players ×19.9 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 28.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10779094138"
    }
   ],
   "site": "https://f-testr.github.io/TrendBot/"
@@ -295,5 +295,6 @@
   "yt:hcNvPpxCBxI": "V01",
   "yt:jLs1x83_tkM": "V05",
   "yt:vuuPgdXxIWY": "V04"
- }
+ },
+ "weekly_done": "2026-W51"
 }
