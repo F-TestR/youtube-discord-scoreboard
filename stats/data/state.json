@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-15T16:43:06Z"
+   "last_ok": "2026-12-16T07:59:33Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,16 +88,16 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-15T16:43:06Z"
+   "last_ok": "2026-12-16T07:59:33Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-15T16:43:06Z",
+ "last_run": "2026-12-16T07:59:33Z",
  "reposted": "v2-launch",
- "scan_day": "2026-12-15",
+ "scan_day": "2026-12-16",
  "sent": {
   "checkin:tt:2026-11-15-cannon-to-the-kraken-cutscene:168": "2026-11-24T13:32:51Z",
   "checkin:tt:2026-11-15-cannon-to-the-kraken-cutscene:24": "2026-11-18T12:00:25Z",
@@ -148,139 +148,139 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-15T16:43:06Z",
+  "fetched": "2026-12-16T07:59:33Z",
   "rows": [
    {
-    "age_days": 2.0,
-    "growth": 8.06,
+    "age_days": 3.0,
+    "growth": 10.57,
     "id": "10787081581",
     "name": "MX Game",
-    "players": 2779.0,
-    "reasons": "players ×8.1 vs last week; buzzing across platforms",
-    "score": 68.0,
+    "players": 3617.0,
+    "reasons": "players ×10.6 vs last week; looks like past breakouts; buzzing across platforms",
+    "score": 63.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10787081581"
    },
    {
-    "age_days": 14.0,
-    "growth": 6.99,
+    "age_days": 2.0,
+    "growth": 10.9,
+    "id": "10787553704",
+    "name": "{brx} [MOD] Find The Lost Plant",
+    "players": 2527.0,
+    "reasons": "players ×10.9 vs last week; buzzing across platforms",
+    "score": 60.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10787553704"
+   },
+   {
+    "age_days": 2.0,
+    "growth": null,
+    "id": "10787596341",
+    "name": "Five Nights TD Legacy [RELEASE]",
+    "players": 4155.0,
+    "reasons": "buzzing across platforms",
+    "score": 56.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10787596341"
+   },
+   {
+    "age_days": 2.0,
+    "growth": null,
+    "id": "10787560108",
+    "name": "Wilko Modded Rivals",
+    "players": 2009.0,
+    "reasons": "buzzing across platforms",
+    "score": 52.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10787560108"
+   },
+   {
+    "age_days": 12.0,
+    "growth": 8.34,
+    "id": "10781159079",
+    "name": "Siren Head: INVASION",
+    "players": 3859.0,
+    "reasons": "looks like past breakouts; players ×8.3 vs last week; forecast: big rise ahead",
+    "score": 51.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10781159079"
+   },
+   {
+    "age_days": 15.0,
+    "growth": 8.19,
     "id": "10780225486",
     "name": "The Purge",
-    "players": 2345.0,
-    "reasons": "looks like past breakouts; growth just accelerated; players ×7.0 vs last week",
-    "score": 60.0,
+    "players": 790.0,
+    "reasons": "looks like past breakouts; players ×8.2 vs last week; forecast: big rise ahead",
+    "score": 43.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10780225486"
    },
    {
-    "age_days": 3.0,
-    "growth": 7.02,
-    "id": "10785257470",
-    "name": "RAGDOLL VALLEY {DND}",
-    "players": 2406.0,
-    "reasons": "players ×7.0 vs last week; looks like past breakouts; buzzing across platforms",
-    "score": 60.0,
+    "age_days": 1.0,
+    "growth": 1.29,
+    "id": "10788257036",
+    "name": "[Pokemon Brick Bronze] Roria Conquest",
+    "players": 636.0,
+    "reasons": "",
+    "score": 42.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10785257470"
+    "url": "https://www.roblox.com/games/start?universeId=10788257036"
    },
    {
-    "age_days": 3.0,
-    "growth": 2.96,
-    "id": "10785977848",
-    "name": "[Pokémon Brick Bronze] | [Roria Conquest]",
-    "players": 852.0,
-    "reasons": "looks like past breakouts; players ×3.0 vs last week; buzzing across platforms",
-    "score": 59.0,
+    "age_days": 13.0,
+    "growth": 7.01,
+    "id": "10780713074",
+    "name": "Snipe For Cars",
+    "players": 1790.0,
+    "reasons": "players ×7.0 vs last week; forecast: big rise ahead; looks like past breakouts",
+    "score": 40.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10785977848"
+    "url": "https://www.roblox.com/games/start?universeId=10780713074"
    },
    {
-    "age_days": 11.0,
-    "growth": 7.94,
+    "age_days": 12.0,
+    "growth": 7.08,
     "id": "10781071412",
     "name": "One Block Horrors But Gun",
-    "players": 8167.0,
-    "reasons": "players ×7.9 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 37.0,
+    "players": 9931.0,
+    "reasons": "players ×7.1 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 39.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10781071412"
    },
    {
-    "age_days": 16.0,
-    "growth": 8.25,
-    "id": "10779729373",
-    "name": "ABC Lima Dasar! [🇮🇩]",
-    "players": 6666.0,
-    "reasons": "players ×8.3 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 35.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779729373"
-   },
-   {
-    "age_days": 12.0,
-    "growth": 27.71,
-    "id": "10780718533",
-    "name": "Make a Story! [Puzzle]",
-    "players": 5336.0,
-    "reasons": "players ×27.7 vs last week; 19 min played per player; forecast: big rise ahead",
-    "score": 35.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10780718533"
-   },
-   {
-    "age_days": 9.0,
-    "growth": 3.16,
-    "id": "10781696105",
-    "name": "cutie game",
-    "players": 2511.0,
-    "reasons": "forecast: big rise ahead; players ×3.2 vs last week; buzzing across platforms",
-    "score": 35.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10781696105"
-   },
-   {
-    "age_days": 12.0,
-    "growth": 9.02,
+    "age_days": 13.0,
+    "growth": 14.51,
     "id": "10780711325",
     "name": "Bike Engine [NEW]",
-    "players": 6209.0,
-    "reasons": "players ×9.0 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 34.0,
+    "players": 12187.0,
+    "reasons": "players ×14.5 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 39.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10780711325"
    },
    {
-    "age_days": 13.0,
-    "growth": 51.91,
-    "id": "10780320827",
-    "name": " Ragdoll Prison",
-    "players": 15524.0,
-    "reasons": "players ×51.9 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 33.0,
+    "age_days": 15.0,
+    "growth": 8.75,
+    "id": "10780119387",
+    "name": "Birmingham Vehicle Simulator",
+    "players": 1793.0,
+    "reasons": "7 min played per player; players ×8.7 vs last week; forecast: big rise ahead",
+    "score": 38.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10780320827"
+    "url": "https://www.roblox.com/games/start?universeId=10780119387"
    },
    {
-    "age_days": 12.0,
-    "growth": 7.43,
+    "age_days": 13.0,
+    "growth": 10.43,
     "id": "10780795358",
     "name": "Ban Don [Beta1.0]",
-    "players": 1931.0,
-    "reasons": "players ×7.4 vs last week; buzzing across platforms",
-    "score": 33.0,
+    "players": 6072.0,
+    "reasons": "players ×10.4 vs last week; buzzing across platforms",
+    "score": 37.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10780795358"
-   },
-   {
-    "age_days": 11.0,
-    "growth": 2.7,
-    "id": "10781190736",
-    "name": "[ Pokémon Brick Bronze ] [ Bronze Redux ]",
-    "players": 2181.0,
-    "reasons": "forecast: big rise ahead; players ×2.7 vs last week; buzzing across platforms",
-    "score": 33.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10781190736"
    }
   ],
   "site": "https://f-testr.github.io/TrendBot/"
