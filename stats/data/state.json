@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-20T06:09:30Z"
+   "last_ok": "2026-12-20T13:12:08Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,14 +88,14 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-20T06:09:30Z"
+   "last_ok": "2026-12-20T13:12:08Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-20T06:09:30Z",
+ "last_run": "2026-12-20T13:12:08Z",
  "reposted": "v2-launch",
  "scan_day": "2026-12-20",
  "sent": {
@@ -148,139 +148,139 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-20T06:09:30Z",
+  "fetched": "2026-12-20T13:12:08Z",
   "rows": [
    {
-    "age_days": 3.0,
-    "growth": 7.17,
-    "id": "10788809491",
-    "name": "MXL",
-    "players": 3927.0,
-    "reasons": "looks like past breakouts; players ×7.2 vs last week; part of a wave (\"mxl\", 1 new games)",
-    "score": 83.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10788809491"
-   },
-   {
-    "age_days": 5.0,
-    "growth": 51.99,
-    "id": "10787667405",
-    "name": "Giftsplosion",
-    "players": 11740.0,
-    "reasons": "10 min played per player; players ×52.0 vs last week; part of a wave (\"giftsplosion\", 1 new games)",
-    "score": 79.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10787667405"
-   },
-   {
-    "age_days": 5.0,
-    "growth": 9.21,
+    "age_days": 6.0,
+    "growth": 18.46,
     "id": "10787596341",
-    "name": "Five Nights TD Legacy [RELEASE]",
-    "players": 6517.0,
-    "reasons": "looks like past breakouts; players ×9.2 vs last week; part of a wave (\"legacy\", 1 new games)",
-    "score": 79.0,
+    "name": "Five Nights TD Legacy [TRADING]",
+    "players": 7213.0,
+    "reasons": "looks like past breakouts; players ×18.5 vs last week; part of a wave (\"legacy\", 1 new games)",
+    "score": 80.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10787596341"
    },
    {
-    "age_days": 1.0,
-    "growth": 3.13,
-    "id": "10789756255",
-    "name": "[❄️UPD] Flagfall: Countryball Wars 🌍",
-    "players": 578.0,
-    "reasons": "part of a wave (\"countryball\", 1 new games); players ×3.1 vs last week; buzzing across platforms",
+    "age_days": 4.0,
+    "growth": 7.03,
+    "id": "10788809491",
+    "name": "MXL",
+    "players": 3825.0,
+    "reasons": "looks like past breakouts; players ×7.0 vs last week; part of a wave (\"mxl\", 1 new games)",
     "score": 78.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10789756255"
+    "url": "https://www.roblox.com/games/start?universeId=10788809491"
    },
    {
-    "age_days": 4.0,
-    "growth": 4.66,
-    "id": "10788132594",
-    "name": "m&m",
-    "players": 3152.0,
-    "reasons": "looks like past breakouts; players ×4.7 vs last week; buzzing across platforms",
+    "age_days": 6.0,
+    "growth": 16.34,
+    "id": "10787667405",
+    "name": "Giftsplosion",
+    "players": 8130.0,
+    "reasons": "9 min played per player; players ×16.3 vs last week; part of a wave (\"giftsplosion\", 1 new games)",
     "score": 72.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10788132594"
+    "url": "https://www.roblox.com/games/start?universeId=10787667405"
    },
    {
-    "age_days": 1.0,
-    "growth": 1.54,
-    "id": "10790036122",
-    "name": "Pokemon Bronze Rebirth",
-    "players": 1163.0,
-    "reasons": "part of a wave (\"rebirth\", 3 new games); buzzing across platforms",
-    "score": 67.0,
+    "age_days": 6.0,
+    "growth": 5.24,
+    "id": "10787551808",
+    "name": "[✂️] Cut To Fit ",
+    "players": 5146.0,
+    "reasons": "players ×5.2 vs last week; part of a wave (\"fit\", 1 new games); charting abroad first (2 countries)",
+    "score": 62.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10790036122"
+    "url": "https://www.roblox.com/games/start?universeId=10787551808"
    },
    {
-    "age_days": 13.0,
-    "growth": 88.05,
+    "age_days": 14.0,
+    "growth": 75.77,
     "id": "10781957975",
     "name": "Be a teacher!",
-    "players": 37371.0,
-    "reasons": "players ×88.0 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 58.0,
+    "players": 25104.0,
+    "reasons": "players ×75.8 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 53.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10781957975"
    },
    {
-    "age_days": 3.0,
-    "growth": 3.14,
-    "id": "10788782055",
-    "name": "Pokemon Rebirth",
-    "players": 1521.0,
-    "reasons": "part of a wave (\"rebirth\", 3 new games); players ×3.1 vs last week; buzzing across platforms",
-    "score": 56.0,
+    "age_days": 2.0,
+    "growth": 1.54,
+    "id": "10790036122",
+    "name": "Pokemon Bronze Rebirth",
+    "players": 1163.0,
+    "reasons": "part of a wave (\"rebirth\", 2 new games); looks like past breakouts",
+    "score": 50.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10788782055"
+    "url": "https://www.roblox.com/games/start?universeId=10790036122"
    },
    {
-    "age_days": 11.0,
-    "growth": 12.39,
+    "age_days": 14.0,
+    "growth": 15.22,
+    "id": "10781798986",
+    "name": "Knife For Animals",
+    "players": 9853.0,
+    "reasons": "players ×15.2 vs last week; 34 min played per player; buzzing across platforms",
+    "score": 49.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10781798986"
+   },
+   {
+    "age_days": 16.0,
+    "growth": 67.16,
+    "id": "10781159079",
+    "name": "Siren: INVASION",
+    "players": 46036.0,
+    "reasons": "players ×67.2 vs last week; buzzing across platforms",
+    "score": 46.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10781159079"
+   },
+   {
+    "age_days": 12.0,
+    "growth": 18.99,
     "id": "10782324981",
     "name": "Become The Boss!",
-    "players": 9128.0,
-    "reasons": "players ×12.4 vs last week; charting abroad first (5 countries); buzzing across platforms",
-    "score": 53.0,
+    "players": 9670.0,
+    "reasons": "players ×19.0 vs last week; buzzing across platforms",
+    "score": 45.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10782324981"
    },
    {
-    "age_days": 18.0,
-    "growth": 8.78,
-    "id": "10780225486",
-    "name": "The Purge",
-    "players": 3676.0,
-    "reasons": "looks like past breakouts; players ×8.8 vs last week; forecast: more growth ahead",
-    "score": 51.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10780225486"
-   },
-   {
-    "age_days": 10.0,
-    "growth": 9.01,
+    "age_days": 11.0,
+    "growth": 11.98,
     "id": "10782889465",
     "name": "Be an Ant 🐜",
-    "players": 6671.0,
-    "reasons": "players ×9.0 vs last week; buzzing across platforms",
-    "score": 51.0,
+    "players": 3616.0,
+    "reasons": "players ×12.0 vs last week; buzzing across platforms",
+    "score": 44.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10782889465"
    },
    {
-    "age_days": 15.0,
-    "growth": 54.17,
-    "id": "10781159079",
-    "name": "Siren Head: INVASION",
-    "players": 38689.0,
-    "reasons": "players ×54.2 vs last week; forecast: more growth ahead; buzzing across platforms",
-    "score": 50.0,
+    "age_days": 21.0,
+    "growth": 67.78,
+    "id": "10779859122",
+    "name": "Thrift Off!",
+    "players": 44147.0,
+    "reasons": "players ×67.8 vs last week; buzzing across platforms",
+    "score": 43.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10781159079"
+    "url": "https://www.roblox.com/games/start?universeId=10779859122"
+   },
+   {
+    "age_days": 16.0,
+    "growth": 15.81,
+    "id": "10781028530",
+    "name": "[🎄] Cookie Playground🍪",
+    "players": 7827.0,
+    "reasons": "players ×15.8 vs last week; charting abroad first (3 countries); buzzing across platforms",
+    "score": 41.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10781028530"
    }
   ],
   "site": "https://f-testr.github.io/TrendBot/"
