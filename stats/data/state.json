@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-23T02:10:46Z"
+   "last_ok": "2026-12-23T09:49:52Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,14 +88,14 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-23T02:10:46Z"
+   "last_ok": "2026-12-23T09:49:52Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-23T02:10:46Z",
+ "last_run": "2026-12-23T09:49:52Z",
  "reposted": "v2-launch",
  "scan_day": "2026-12-23",
  "sent": {
@@ -148,139 +148,139 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-23T02:10:46Z",
+  "fetched": "2026-12-23T09:49:52Z",
   "rows": [
    {
-    "age_days": 22.0,
-    "growth": 11.16,
-    "id": "10780108863",
-    "name": "😈 Steal & Defend Pets",
-    "players": 9678.0,
-    "reasons": "players ×11.2 vs last week; forecast: big rise ahead; charting abroad first (3 countries)",
-    "score": 38.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10780108863"
-   },
-   {
-    "age_days": 4.0,
-    "growth": 22.82,
+    "age_days": 5.0,
+    "growth": 23.76,
     "id": "10789991794",
     "name": "Santa Doesn't Knock [HORROR]",
-    "players": 10187.0,
-    "reasons": "looks like past breakouts; players ×22.8 vs last week; part of a wave (\"knock\", 1 new games)",
+    "players": 9949.0,
+    "reasons": "looks like past breakouts; players ×23.8 vs last week; part of a wave (\"santa\", 1 new games)",
     "score": 38.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10789991794"
    },
    {
-    "age_days": 9.0,
-    "growth": 7.35,
-    "id": "10786821804",
-    "name": "[💪] Half Ragdoll",
-    "players": 2828.0,
-    "reasons": "players ×7.4 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 38.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10786821804"
-   },
-   {
-    "age_days": 17.0,
-    "growth": 8.46,
-    "id": "10781278365",
-    "name": "🕺Trending Emote Dance",
-    "players": 5570.0,
-    "reasons": "players ×8.5 vs last week; 24 min played per player; forecast: big rise ahead",
-    "score": 38.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10781278365"
-   },
-   {
     "age_days": 23.0,
-    "growth": 134.04,
-    "id": "10779859122",
-    "name": "Thrift Off!",
-    "players": 53768.0,
-    "reasons": "players ×134.0 vs last week; buzzing across platforms",
+    "growth": 7.87,
+    "id": "10780108863",
+    "name": "😈 Steal & Defend Pets",
+    "players": 11430.0,
+    "reasons": "players ×7.9 vs last week; forecast: big rise ahead; charting abroad first (4 countries)",
     "score": 38.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779859122"
-   },
-   {
-    "age_days": 17.0,
-    "growth": 3.32,
-    "id": "10781258874",
-    "name": "0 to 1000 mph",
-    "players": 3110.0,
-    "reasons": "forecast: big rise ahead; looks like past breakouts; players ×3.3 vs last week",
-    "score": 38.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10781258874"
-   },
-   {
-    "age_days": 12.0,
-    "growth": 2.57,
-    "id": "10783624764",
-    "name": "!Build a pool!💦",
-    "players": 1723.0,
-    "reasons": "looks like past breakouts; players ×2.6 vs last week; forecast: more growth ahead",
-    "score": 38.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10783624764"
+    "url": "https://www.roblox.com/games/start?universeId=10780108863"
    },
    {
     "age_days": 9.0,
-    "growth": 6.33,
+    "growth": 20.98,
+    "id": "10787551808",
+    "name": "[✂️] Cut To Fit ",
+    "players": 14949.0,
+    "reasons": "players ×21.0 vs last week; forecast: big rise ahead; 34 min played per player",
+    "score": 38.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10787551808"
+   },
+   {
+    "age_days": 21.0,
+    "growth": 8.08,
+    "id": "10780521896",
+    "name": "[🛍️] My Mall Empire",
+    "players": 4210.0,
+    "reasons": "players ×8.1 vs last week; forecast: big rise ahead; charting abroad first (6 countries)",
+    "score": 38.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10780521896"
+   },
+   {
+    "age_days": 10.0,
+    "growth": 8.98,
     "id": "10786736060",
     "name": "Superhero Sim",
-    "players": 1734.0,
-    "reasons": "forecast: big rise ahead; players ×6.3 vs last week; looks like past breakouts",
+    "players": 5009.0,
+    "reasons": "players ×9.0 vs last week; forecast: big rise ahead; charting abroad first (5 countries)",
     "score": 38.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10786736060"
    },
    {
-    "age_days": 16.0,
-    "growth": 55.72,
+    "age_days": 17.0,
+    "growth": 88.8,
     "id": "10781882949",
     "name": "THE BLEAK",
-    "players": 19816.0,
-    "reasons": "players ×55.7 vs last week; buzzing across platforms",
+    "players": 31522.0,
+    "reasons": "players ×88.8 vs last week; buzzing across platforms",
     "score": 38.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10781882949"
    },
    {
-    "age_days": 15.0,
-    "growth": 7.01,
-    "id": "10782164943",
-    "name": "Coded Fashion Show",
-    "players": 4200.0,
-    "reasons": "forecast: big rise ahead; players ×7.0 vs last week; buzzing across platforms",
-    "score": 38.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10782164943"
-   },
-   {
-    "age_days": 15.0,
-    "growth": 15.89,
-    "id": "10782095153",
-    "name": "Grow A Concert",
-    "players": 7504.0,
-    "reasons": "players ×15.9 vs last week; forecast: big rise ahead; charting abroad first (4 countries)",
-    "score": 38.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10782095153"
-   },
-   {
     "age_days": 8.0,
-    "growth": 10.71,
-    "id": "10787551808",
-    "name": "[✂️] Cut To Fit ",
-    "players": 10924.0,
-    "reasons": "players ×10.7 vs last week; 37 min played per player; buzzing across platforms",
+    "growth": 11.92,
+    "id": "10788077468",
+    "name": "THATS NOT AUNTIE",
+    "players": 5884.0,
+    "reasons": "players ×11.9 vs last week; buzzing across platforms",
     "score": 38.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10787551808"
+    "url": "https://www.roblox.com/games/start?universeId=10788077468"
+   },
+   {
+    "age_days": 5.0,
+    "growth": 8.19,
+    "id": "10789891755",
+    "name": "M-M-S",
+    "players": 2403.0,
+    "reasons": "players ×8.2 vs last week; buzzing across platforms",
+    "score": 38.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10789891755"
+   },
+   {
+    "age_days": 12.0,
+    "growth": 9.99,
+    "id": "10784453814",
+    "name": "Throw Powers for Superheroes",
+    "players": 3339.0,
+    "reasons": "players ×10.0 vs last week; looks like past breakouts; buzzing across platforms",
+    "score": 38.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10784453814"
+   },
+   {
+    "age_days": 10.0,
+    "growth": 11.21,
+    "id": "10786821804",
+    "name": "🎄Half Ragdoll",
+    "players": 4649.0,
+    "reasons": "players ×11.2 vs last week; buzzing across platforms",
+    "score": 38.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10786821804"
+   },
+   {
+    "age_days": 11.0,
+    "growth": 6.02,
+    "id": "10785269585",
+    "name": "Jurassic Playground ",
+    "players": 1849.0,
+    "reasons": "forecast: big rise ahead; players ×6.0 vs last week; buzzing across platforms",
+    "score": 38.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10785269585"
+   },
+   {
+    "age_days": 18.0,
+    "growth": 18.7,
+    "id": "10781258874",
+    "name": "0 to 1000 mph",
+    "players": 7217.0,
+    "reasons": "players ×18.7 vs last week; 20 min played per player; forecast: big rise ahead",
+    "score": 38.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10781258874"
    }
   ],
   "site": "https://f-testr.github.io/TrendBot/"
