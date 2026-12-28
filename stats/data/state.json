@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-28T00:56:50Z"
+   "last_ok": "2026-12-28T07:58:45Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,14 +88,14 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2026-12-28T00:56:50Z"
+   "last_ok": "2026-12-28T07:58:45Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2026-12-28T00:56:50Z",
+ "last_run": "2026-12-28T07:58:45Z",
  "reposted": "v2-launch",
  "scan_day": "2026-12-28",
  "sent": {
@@ -148,139 +148,139 @@
   }
  },
  "trends_cache": {
-  "fetched": "2026-12-28T00:56:50Z",
+  "fetched": "2026-12-28T07:58:45Z",
   "rows": [
    {
-    "age_days": 7.0,
-    "growth": 10.04,
+    "age_days": 2.0,
+    "growth": null,
+    "id": "10794854287",
+    "name": "[⏳] Destroy The City ",
+    "players": 6814.0,
+    "reasons": "buzzing across platforms",
+    "score": 75.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10794854287"
+   },
+   {
+    "age_days": 8.0,
+    "growth": 15.28,
     "id": "10791341545",
     "name": "Surf Giant Wave",
-    "players": 7429.0,
-    "reasons": "players ×10.0 vs last week; forecast: big rise ahead; part of a wave (\"giant\", 1 new games)",
-    "score": 52.0,
+    "players": 9883.0,
+    "reasons": "players ×15.3 vs last week; buzzing across platforms",
+    "score": 58.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10791341545"
    },
    {
-    "age_days": 15.0,
-    "growth": 11.77,
-    "id": "10786038008",
-    "name": "Velo [Release]",
-    "players": 15451.0,
-    "reasons": "players ×11.8 vs last week; forecast: big rise ahead; charting abroad first (3 countries)",
-    "score": 52.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10786038008"
-   },
-   {
-    "age_days": 13.0,
-    "growth": 29.45,
-    "id": "10787602997",
-    "name": "Last Warzone",
-    "players": 31118.0,
-    "reasons": "players ×29.4 vs last week; 40 min played per player; buzzing across platforms",
-    "score": 52.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10787602997"
-   },
-   {
-    "age_days": 14.0,
-    "growth": 28.51,
-    "id": "10786736060",
-    "name": "[🎄] Superhero Sim",
-    "players": 14985.0,
-    "reasons": "players ×28.5 vs last week; forecast: more growth ahead; buzzing across platforms",
-    "score": 52.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10786736060"
-   },
-   {
-    "age_days": 11.0,
-    "growth": 26.69,
-    "id": "10788705688",
-    "name": "Drive An Uber [🎁]",
-    "players": 11605.0,
-    "reasons": "players ×26.7 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 52.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10788705688"
-   },
-   {
     "age_days": 12.0,
-    "growth": 47.01,
-    "id": "10788077468",
-    "name": "THATS NOT AUNTIE",
-    "players": 31334.0,
-    "reasons": "players ×47.0 vs last week; forecast: big rise ahead; 32 min played per player",
-    "score": 52.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10788077468"
-   },
-   {
-    "age_days": 5.0,
-    "growth": 4.95,
-    "id": "10792941680",
-    "name": "[⚔️BACK] Lifesteal PVP",
-    "players": 2267.0,
-    "reasons": "looks like past breakouts; players ×4.9 vs last week; part of a wave (\"lifesteal\", 1 new games)",
-    "score": 52.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10792941680"
-   },
-   {
-    "age_days": 11.0,
-    "growth": 7.87,
+    "growth": 11.53,
     "id": "10788853972",
     "name": "Realistic Cheese Pull Playground",
-    "players": 6275.0,
-    "reasons": "players ×7.9 vs last week; part of a wave (\"realistic\", 1 new games); buzzing across platforms",
-    "score": 52.0,
+    "players": 4724.0,
+    "reasons": "players ×11.5 vs last week; forecast: big rise ahead; charting abroad first (4 countries)",
+    "score": 57.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10788853972"
    },
    {
-    "age_days": 16.0,
-    "growth": 8.81,
-    "id": "10784940274",
-    "name": "Race An Egg",
-    "players": 6756.0,
-    "reasons": "players ×8.8 vs last week; charting abroad first (5 countries); 30 min played per player",
-    "score": 52.0,
+    "age_days": 14.0,
+    "growth": 54.36,
+    "id": "10787602997",
+    "name": "Last Warzone",
+    "players": 28931.0,
+    "reasons": "players ×54.4 vs last week; forecast: more growth ahead; buzzing across platforms",
+    "score": 55.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10784940274"
+    "url": "https://www.roblox.com/games/start?universeId=10787602997"
+   },
+   {
+    "age_days": 16.0,
+    "growth": 20.4,
+    "id": "10786038008",
+    "name": "Velo [Release]",
+    "players": 18083.0,
+    "reasons": "players ×20.4 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 54.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10786038008"
+   },
+   {
+    "age_days": 10.0,
+    "growth": 7.24,
+    "id": "10789829790",
+    "name": "Pentolan",
+    "players": 6161.0,
+    "reasons": "players ×7.2 vs last week; charting abroad first (1 countries); buzzing across platforms",
+    "score": 54.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10789829790"
+   },
+   {
+    "age_days": 25.0,
+    "growth": 14.09,
+    "id": "10780756298",
+    "name": "[NEW] Juragan Kost Simulator",
+    "players": 53414.0,
+    "reasons": "players ×14.1 vs last week; charting abroad first (1 countries); buzzing across platforms",
+    "score": 50.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10780756298"
+   },
+   {
+    "age_days": 12.0,
+    "growth": 32.96,
+    "id": "10788705688",
+    "name": "Drive An Uber [🎁]",
+    "players": 11166.0,
+    "reasons": "players ×33.0 vs last week; forecast: big rise ahead; buzzing across platforms",
+    "score": 50.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10788705688"
+   },
+   {
+    "age_days": 13.0,
+    "growth": 22.51,
+    "id": "10787987220",
+    "name": "PorePop! Removes Blackheads ASMR",
+    "players": 25451.0,
+    "reasons": "players ×22.5 vs last week; 32 min played per player; buzzing across platforms",
+    "score": 49.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10787987220"
+   },
+   {
+    "age_days": 6.0,
+    "growth": 2.98,
+    "id": "10792666023",
+    "name": "Kaiju Impact: Godzilla x Kong Titan Brawler",
+    "players": 1348.0,
+    "reasons": "looks like past breakouts; players ×3.0 vs last week; part of a wave (\"godzilla\", 1 new games)",
+    "score": 49.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10792666023"
    },
    {
     "age_days": 8.0,
-    "growth": 9.96,
-    "id": "10790581438",
-    "name": "Pokemon Rebirth",
-    "players": 4233.0,
-    "reasons": "players ×10.0 vs last week; buzzing across platforms",
-    "score": 52.0,
+    "growth": 6.37,
+    "id": "10791474046",
+    "name": "Don't Get Kicked!",
+    "players": 1776.0,
+    "reasons": "players ×6.4 vs last week; charting abroad first (5 countries); buzzing across platforms",
+    "score": 48.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10790581438"
+    "url": "https://www.roblox.com/games/start?universeId=10791474046"
    },
    {
-    "age_days": 9.0,
-    "growth": 6.07,
-    "id": "10789891755",
-    "name": "M-M-S",
-    "players": 3652.0,
-    "reasons": "players ×6.1 vs last week; buzzing across platforms",
-    "score": 52.0,
+    "age_days": 13.0,
+    "growth": null,
+    "id": "10788077468",
+    "name": "THATS NOT AUNTIE",
+    "players": 29264.0,
+    "reasons": "forecast: big rise ahead; 34 min played per player; buzzing across platforms",
+    "score": 48.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10789891755"
-   },
-   {
-    "age_days": 9.0,
-    "growth": 7.39,
-    "id": "10789829790",
-    "name": "Pentolan [BETA]",
-    "players": 5976.0,
-    "reasons": "players ×7.4 vs last week; charting abroad first (1 countries); buzzing across platforms",
-    "score": 52.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10789829790"
+    "url": "https://www.roblox.com/games/start?universeId=10788077468"
    }
   ],
   "site": "https://f-testr.github.io/TrendBot/"
