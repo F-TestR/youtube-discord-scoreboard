@@ -2490,5 +2490,19 @@
    "youtube_analytics": "not_connected"
   },
   "ts": "2026-12-30T21:59:33Z"
+ },
+ {
+  "mode": "live",
+  "ok": true,
+  "seconds": 8.6,
+  "sent": 4,
+  "statuses": {
+   "discord": "ok",
+   "instagram": "not_connected",
+   "tiktok": "typed",
+   "youtube": "ok",
+   "youtube_analytics": "not_connected"
+  },
+  "ts": "2026-12-31T02:30:46Z"
  }
 ]
