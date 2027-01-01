@@ -75,7 +75,7 @@
   "discord": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2027-01-01T00:19:32Z"
+   "last_ok": "2027-01-01T08:05:15Z"
   },
   "instagram": {
    "alerted": false,
@@ -88,14 +88,14 @@
   "youtube": {
    "alerted": false,
    "fails": 0,
-   "last_ok": "2027-01-01T00:19:32Z"
+   "last_ok": "2027-01-01T08:05:15Z"
   },
   "youtube_analytics": {
    "alerted": false,
    "fails": 0
   }
  },
- "last_run": "2027-01-01T00:19:32Z",
+ "last_run": "2027-01-01T08:05:15Z",
  "reposted": "v2-launch",
  "scan_day": "2027-01-01",
  "sent": {
@@ -148,139 +148,139 @@
   }
  },
  "trends_cache": {
-  "fetched": "2027-01-01T00:19:32Z",
+  "fetched": "2027-01-01T08:05:15Z",
   "rows": [
    {
-    "age_days": 17.0,
-    "growth": 26.38,
+    "age_days": 18.0,
+    "growth": 32.11,
     "id": "10787394840",
     "name": "Anomaly Elevator",
-    "players": 18204.0,
-    "reasons": "players ×26.4 vs last week; 21 min played per player; forecast: more growth ahead",
-    "score": 37.0,
+    "players": 25189.0,
+    "reasons": "players ×32.1 vs last week; 26 min played per player; forecast: more growth ahead",
+    "score": 35.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10787394840"
    },
    {
-    "age_days": 16.0,
-    "growth": 11.56,
+    "age_days": 18.0,
+    "growth": 4.47,
+    "id": "10787667405",
+    "name": "Giftsplosion",
+    "players": 53313.0,
+    "reasons": "12 min played per player; players ×4.5 vs last week; buzzing across platforms",
+    "score": 35.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10787667405"
+   },
+   {
+    "age_days": 20.0,
+    "growth": 27.41,
+    "id": "10785898290",
+    "name": "One Armed Drivers [ALPHA]",
+    "players": 20107.0,
+    "reasons": "players ×27.4 vs last week; 28 min played per player; forecast: more growth ahead",
+    "score": 35.0,
+    "sea": false,
+    "url": "https://www.roblox.com/games/start?universeId=10785898290"
+   },
+   {
+    "age_days": 17.0,
+    "growth": 12.28,
     "id": "10788230138",
     "name": "[BETA] BikeLife France",
-    "players": 4637.0,
-    "reasons": "players ×11.6 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 37.0,
+    "players": 5509.0,
+    "reasons": "players ×12.3 vs last week; forecast: big rise ahead; 40 min played per player",
+    "score": 35.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10788230138"
    },
    {
-    "age_days": 28.0,
-    "growth": 18.39,
-    "id": "10780756298",
-    "name": "[NEW] Juragan Kost Simulator",
-    "players": 66792.0,
-    "reasons": "players ×18.4 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 37.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10780756298"
-   },
-   {
-    "age_days": 15.0,
-    "growth": 14.86,
-    "id": "10788830541",
-    "name": "[BIG UPDATE] Redline Rivals",
-    "players": 5243.0,
-    "reasons": "players ×14.9 vs last week; forecast: big rise ahead; charting abroad first (5 countries)",
-    "score": 37.0,
-    "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10788830541"
-   },
-   {
-    "age_days": 19.0,
-    "growth": 10.27,
+    "age_days": 20.0,
+    "growth": 9.27,
     "id": "10786038008",
     "name": "Velo [Release]",
-    "players": 42355.0,
-    "reasons": "players ×10.3 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 37.0,
+    "players": 38981.0,
+    "reasons": "players ×9.3 vs last week; forecast: more growth ahead; buzzing across platforms",
+    "score": 35.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10786038008"
    },
    {
-    "age_days": 11.0,
-    "growth": 18.65,
-    "id": "10791341545",
-    "name": "Surf Giant Wave",
-    "players": 20431.0,
-    "reasons": "players ×18.6 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 37.0,
+    "age_days": 16.0,
+    "growth": 6.71,
+    "id": "10788830541",
+    "name": "[BIG UPDATE] Redline Rivals",
+    "players": 4316.0,
+    "reasons": "forecast: big rise ahead; players ×6.7 vs last week; charting abroad first (1 countries)",
+    "score": 35.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10791341545"
+    "url": "https://www.roblox.com/games/start?universeId=10788830541"
    },
    {
-    "age_days": 32.0,
-    "growth": 3.51,
-    "id": "10779895452",
-    "name": "2 Player Mansion Tycoon 🌴",
-    "players": 8199.0,
-    "reasons": "forecast: big rise ahead; players ×3.5 vs last week; charting abroad first (2 countries)",
-    "score": 37.0,
+    "age_days": 29.0,
+    "growth": 19.08,
+    "id": "10780756298",
+    "name": "[NEW] Juragan Kost Simulator",
+    "players": 61721.0,
+    "reasons": "players ×19.1 vs last week; buzzing across platforms",
+    "score": 35.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10779895452"
+    "url": "https://www.roblox.com/games/start?universeId=10780756298"
    },
    {
-    "age_days": 11.0,
-    "growth": 53.65,
+    "age_days": 12.0,
+    "growth": 42.3,
     "id": "10791474046",
     "name": "Don't Get Kicked!",
-    "players": 21610.0,
-    "reasons": "players ×53.6 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 37.0,
+    "players": 23060.0,
+    "reasons": "players ×42.3 vs last week; forecast: more growth ahead; buzzing across platforms",
+    "score": 35.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10791474046"
    },
    {
-    "age_days": 16.0,
-    "growth": 9.96,
-    "id": "10788437365",
-    "name": "Fruit Maternity [Anomaly]",
-    "players": 5022.0,
-    "reasons": "players ×10.0 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 37.0,
+    "age_days": 18.0,
+    "growth": 17.84,
+    "id": "10787579511",
+    "name": "Realistic Parkour",
+    "players": 25045.0,
+    "reasons": "players ×17.8 vs last week; forecast: more growth ahead; buzzing across platforms",
+    "score": 35.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10788437365"
+    "url": "https://www.roblox.com/games/start?universeId=10787579511"
    },
    {
-    "age_days": 15.0,
-    "growth": 6.79,
+    "age_days": 16.0,
+    "growth": 6.74,
     "id": "10788705688",
-    "name": "Drive An Uber [🎁]",
-    "players": 16408.0,
-    "reasons": "players ×6.8 vs last week; forecast: more growth ahead; buzzing across platforms",
-    "score": 37.0,
+    "name": "Drive An Uber [🎇]",
+    "players": 16948.0,
+    "reasons": "players ×6.7 vs last week; forecast: more growth ahead; buzzing across platforms",
+    "score": 35.0,
     "sea": false,
     "url": "https://www.roblox.com/games/start?universeId=10788705688"
    },
    {
     "age_days": 12.0,
-    "growth": 41.65,
-    "id": "10790264741",
-    "name": "[🎄] Color Mix",
-    "players": 22913.0,
-    "reasons": "players ×41.6 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 37.0,
+    "growth": 13.88,
+    "id": "10791341545",
+    "name": "Surf Giant Wave",
+    "players": 18559.0,
+    "reasons": "players ×13.9 vs last week; forecast: more growth ahead; buzzing across platforms",
+    "score": 35.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10790264741"
+    "url": "https://www.roblox.com/games/start?universeId=10791341545"
    },
    {
-    "age_days": 16.0,
-    "growth": 5.15,
-    "id": "10788149189",
-    "name": "Animal Meme Evolution [2030]",
-    "players": 2335.0,
-    "reasons": "players ×5.1 vs last week; forecast: big rise ahead; buzzing across platforms",
-    "score": 37.0,
+    "age_days": 22.0,
+    "growth": 6.38,
+    "id": "10783713927",
+    "name": "Truck Driver",
+    "players": 22232.0,
+    "reasons": "players ×6.4 vs last week; buzzing across platforms",
+    "score": 35.0,
     "sea": false,
-    "url": "https://www.roblox.com/games/start?universeId=10788149189"
+    "url": "https://www.roblox.com/games/start?universeId=10783713927"
    }
   ],
   "site": "https://f-testr.github.io/TrendBot/"
